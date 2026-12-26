@@ -41,6 +41,10 @@
       "renamed_classes": [
         { "from": "RealtimeHub", "to": "MailflareHub" }
       ]
+    },
+	{
+      "tag": "v3",
+      "deleted_classes": ["RealtimeHub"]
     }
 	],
 	"triggers": {
