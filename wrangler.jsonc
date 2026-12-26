@@ -25,7 +25,7 @@
 		"bindings": [
 			{
 				"name": "REALTIME",
-				"class_name": "MailflareHub",
+				"class_name": "RealtimeHub",
 			},
 		],
 	},
@@ -36,16 +36,6 @@
 				"RealtimeHub",
 			],
 		},
-		{
-      "tag": "v2",
-      "renamed_classes": [
-        { "from": "RealtimeHub", "to": "MailflareHub" }
-      ]
-    },
-	{
-      "tag": "v3",
-      "deleted_classes": ["RealtimeHub"]
-    }
 	],
 	"triggers": {
 		"crons": ["0 2 * * *", "*/5 * * * *"],
